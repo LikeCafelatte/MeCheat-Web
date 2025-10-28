@@ -1,0 +1,32 @@
+.report-scammer-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #2c2c2c 0%, #1a1a1a 100%);
+  color: #ffffff;
+  padding: 2rem;
+}
+
+.upload-section {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.upload-button {
+  padding: 1.5rem 3rem;
+  font-size: 1.1rem;
+  border: 2px dashed rgba(255, 193, 7, 0.6);
+  border-radius: 8px;
+  background: rgba(255, 193, 7, 0.1);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-button:hover {
+  background: rgba(255, 193, 7, 0.2);
+  border-color: rgba(255, 193, 7, 0.8);
+}
+
+.upload-button .required {
+  color: #ff6b6b;
+  margin-left: 0.5rem;
+}
