@@ -1,0 +1,29 @@
+{
+  "name": "mecheat-web",
+  "private": true,
+  "version": "0.0.1",
+  "description": "MeCheat 사기꾼 조회 시스템 웹 프론트엔드",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "mecheat",
+    "scammer",
+    "검색"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "axios": "^1.13.0",
+    "react-router-dom": "^7.9.4"
+  }
+}
